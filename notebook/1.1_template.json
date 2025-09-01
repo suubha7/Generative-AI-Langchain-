@@ -1,0 +1,17 @@
+{
+    "name": null,
+    "input_variables": [
+        "length",
+        "topic",
+        "user_age"
+    ],
+    "optional_variables": [],
+    "output_parser": null,
+    "partial_variables": {},
+    "metadata": null,
+    "tags": null,
+    "template": " \n    You are a helpful assistant.\n    The user is {user_age} years old.\n\n    Write about the topic: \"{topic}\".\n\n    Make the explanation {length} in detail,\n    and ensure it is age-appropriate.\n    ",
+    "template_format": "f-string",
+    "validate_template": false,
+    "_type": "prompt"
+}
